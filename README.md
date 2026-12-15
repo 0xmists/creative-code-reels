@@ -24,6 +24,10 @@ No setup at all? Double-click `love-words-flower/love-flower-standalone.html`.
 - Copy code from GitHub, not from the PDF. Use the **Raw** button or **Code → Download ZIP**.
 - Don't copy `node_modules`; `npm install` recreates it.
 
+## ❤ Love Heart · TouchDesigner style — [love-heart-td](./love-heart-td)
+
+4,000 wireframe birds dissolve into 460,000 particles that build a 3D heart of "I love you" in 117 languages, then crumble into dust. One HTML file (three.js + GLSL). Run `npx serve .` in the folder, or export the exact MP4 with `python render.py`.
+
 ## 🌹 Rose Bouquet — [particle-rose-bouquet](./particle-rose-bouquet)
 
 36 red roses bloom from tiny buds in 30 seconds, made of about 460,000 particles. React Three Fiber + GLSL. Run `npm install` then `npm run dev` in the folder, or just double-click `rose-bouquet-standalone.html`.
