@@ -24,6 +24,10 @@ No setup at all? Double-click `love-words-flower/love-flower-standalone.html`.
 - Copy code from GitHub, not from the PDF. Use the **Raw** button or **Code → Download ZIP**.
 - Don't copy `node_modules`; `npm install` recreates it.
 
+## 🌸 Code Sakura — [code-sakura](./code-sakura)
+
+A 3D cherry-blossom tree that grows out of code: green glowing skeleton → wood → pink blossoms → falling petals. Just double-click `code-sakura/code-sakura.html`, no install needed. Drag to rotate, scroll to zoom.
+
 More projects coming soon. Follow **Arpita Tech AI** on Instagram.
 
 ## Credits
