@@ -4,6 +4,14 @@ Source code for the creative-coding reels on **Arpita Tech AI** (Instagram).
 
 Many of you asked for the code after copying it from the PDF didn't work (PDFs add line numbers and break the indentation). Here it is, clean and ready to run.
 
+## 🤍 Love letter portrait — [love-letter-portrait](./love-letter-portrait)
+
+Any photo, rewritten using only "I love you" in 12 languages. It starts in black and white, and the words under your mouse take the photo's colour and float. One `index.html` (canvas 2D). Run it with `npm start` inside the folder, then open http://localhost:5173.
+
+## 🌌 I miss you · a universe of words — [i-miss-you-universe](./i-miss-you-universe)
+
+A tiny three.js universe: every dot on the orbits is "I miss you". Press the button, and the words fly in and settle into rings around the sun. One `index.html`. Run it with `npm start` inside the folder, then open http://localhost:5173.
+
 ## 🌹 The language of love — [love-words-flower](./love-words-flower)
 
 A peony-rose made entirely of sentences that mean "I love you" in 117 languages, each in its own script. About 23,000 sentences gather out of the dark, form a bud, rise on a growing stem and bloom above a glossy black mirror. React Three Fiber + custom GLSL shaders, no images or 3D models.
