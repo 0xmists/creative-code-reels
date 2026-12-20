@@ -4,6 +4,10 @@ Source code for the creative-coding reels on **Arpita Tech AI** (Instagram).
 
 Many of you asked for the code after copying it from the PDF didn't work (PDFs add line numbers and break the indentation). Here it is, clean and ready to run.
 
+## 🥺 Sorry portrait — [sorry-portrait](./sorry-portrait)
+
+Any photo, rewritten using only "sorry" in Indian and foreign languages. Black and white until your mouse passes over it: the words glow red, take the photo's colour and float, and "please forgive me" starts beating. One `index.html`. Run it with `npm start` inside the folder, then open http://localhost:5173.
+
 ## 🧸 Sorry teddy · For You — [sorry-teddy](./sorry-teddy)
 
 A FOR YOU letter written only with "sorry" in many languages. It unravels like a thread and knits itself into a teddy holding a heart, where the sorrys light up one by one. Python + pygame, one file. Run `pip install pygame numpy` then `python sorry_teddy.py` inside the folder.
