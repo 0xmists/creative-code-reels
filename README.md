@@ -4,6 +4,10 @@ Source code for the creative-coding reels on **Arpita Tech AI** (Instagram).
 
 Many of you asked for the code after copying it from the PDF didn't work (PDFs add line numbers and break the indentation). Here it is, clean and ready to run.
 
+## 🎄 Christmas tree of sentences — [christmas-tree-sentences](./christmas-tree-sentences)
+
+A Christmas tree written with "Merry Christmas" in 26 languages. Every branch is one long sentence bent along the branch, twigs are shorter sentences. It writes itself from the bottom up, then the star, the lights, the gifts and the snow. three.js, one `index.html`. Run it with `npm start` inside the folder, then open http://localhost:5173.
+
 ## 🥺 Sorry portrait — [sorry-portrait](./sorry-portrait)
 
 Any photo, rewritten using only "sorry" in Indian and foreign languages. Black and white until your mouse passes over it: the words glow red, take the photo's colour and float, and "please forgive me" starts beating. One `index.html`. Run it with `npm start` inside the folder, then open http://localhost:5173.
